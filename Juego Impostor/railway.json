@@ -1,0 +1,7 @@
+{
+  "build": {
+    "installCommand": "npm install && npm run client-install",
+    "buildCommand": "npm run build --prefix client || (cd client && npm run build)",
+    "startCommand": "node server/server.js"
+  }
+}
